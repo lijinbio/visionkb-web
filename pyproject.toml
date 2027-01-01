@@ -17,7 +17,7 @@ classifiers = [
   "Topic :: Scientific/Engineering :: Bio-Informatics",
 ]
 dependencies = [
-  "fastapi>=0.162,<0.170",
+  "fastapi>=0.162,<0.171",
   "uvicorn>=0.54",
   "httpx2>=2.16",
   "anthropic>=2.8,<3",
